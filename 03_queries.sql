@@ -34,7 +34,6 @@ WHERE full_name = 'Claire Dubois';
 
 /*5. Retrieve the email addresses of all users who are not managers.*/
 
-MY CODE
 SELECT email FROM Users
 WHERE user_id NOT IN( SELECT user_id FROM Managers);
 
